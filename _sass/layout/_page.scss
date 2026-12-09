@@ -106,6 +106,46 @@
   }
 }
 
+.research-experience__entry {
+  display: grid;
+  grid-template-columns: clamp(3.5rem, 12vw, 6rem) minmax(0, 1fr);
+  align-items: center;
+  gap: 1em;
+  padding: 1em 0;
+
+  & + & { border-top: 1px solid var(--global-border-color); }
+
+  .research-experience__logo {
+    width: 100%;
+    height: 3.75rem;
+    object-fit: contain;
+    background: white;
+    border-radius: 4px;
+  }
+
+  h2 {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 1.05em;
+    line-height: 1.35;
+
+    a { text-decoration: none; }
+    span { font-size: 0.88em; font-weight: normal; }
+  }
+
+  .research-experience__meta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.15em 1em;
+    margin-top: 0.3em;
+    font-size: 0.85em;
+  }
+
+  p { margin: 0.4em 0 0; font-size: 0.93em; }
+}
+
 .page__hero {
   position: relative;
   margin-bottom: 2em;
