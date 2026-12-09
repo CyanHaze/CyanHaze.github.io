@@ -13,7 +13,6 @@
   advisor: Yiyi Liao
   advisor_url: https://yiyiliao.github.io/
   period: May 2026 – Present
-  description: I use low-frequency rotary embeddings and camera poses to encode visual information in π0.5 for dexterous manipulation.
 
 - lab: Advanced Intelligent Machines (AIM)
   url: https://aim-uofa.github.io/
@@ -22,7 +21,6 @@
   advisor: Hao Chen
   advisor_url: https://stan-haochen.github.io/
   period: Mar 2026 – Present
-  description: I reconstruct interacting hands and objects in 3D from video to build simulation-ready data for reinforcement learning.
 
 - lab: ZJU3DV, CAD&CG Lab
   url: https://github.com/zju3dv
@@ -31,4 +29,3 @@
   advisor: Zhaopeng Cui
   advisor_url: https://zhpcui.github.io/
   period: Sep 2025 – Feb 2026
-  description: I trained and evaluated local planners for mobile robots and visualized their trajectories in simulation to study navigation safety.
