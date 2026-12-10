@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Courses · Learning · Kai Cheng</title>
+  <meta name="description" content="Curriculum and course notes.">
+  <meta name="theme-color" content="#f9fbfb">
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/images/favicon-32x32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon-180x180.png">
+  <script>
+    (function () {
+      var pref = null;
+      try { pref = localStorage.getItem('cyanhaze-theme'); } catch (e) {}
+      document.documentElement.dataset.theme = pref || 'light';
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/assets/home/style.css">
+  <script src="/assets/home/main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <nav class="top-nav top-nav--subpage" aria-label="Primary navigation">
+    <div class="top-nav__inner">
+      <a class="top-nav__brand" href="/">Kai Cheng</a>
+      <div class="top-nav__right">
+        <div class="top-nav__links">
+          <a href="/">Home</a>
+          <a href="/thoughts/">Thoughts</a>
+          <a href="/learning/" class="is-active">Learning</a>
+          <a href="/journal/">Journal</a>
+          <a href="/life/">Life</a>
+        </div>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme" title="Toggle light / dark theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.5"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main" class="page">
+    <header class="subpage-header">
+      <h1 class="subpage-title">🎓 Courses</h1>
+      <div class="subpage-tabs" role="group" aria-label="Filter courses">
+        <button type="button" class="tab-pill" data-filter-group="all" aria-pressed="true">All (8)</button>
+        <button type="button" class="tab-pill" data-filter-group="ai" aria-pressed="false">AI (6)</button>
+        <button type="button" class="tab-pill" data-filter-group="cs" aria-pressed="false">CS (2)</button>
+      </div>
+    </header>
+    <div class="course-grid">
+      <a class="course-card" data-group="ai" href="/learning/courses/CS231A-Computer-Vision-3D/">
+        <div class="course-card__top">
+          <span class="course-card__school">Stanford · CS231A</span>
+          <span class="course-tag">AI</span>
+        </div>
+        <h2 class="course-card__title">Computer Vision: From 3D Perception to 3D Reconstruction</h2>
+        <p class="course-card__desc">A comprehensive course on 3D computer vision — geometry, reconstruction, and beyond</p>
+        <div class="course-card__foot">Summer 2026</div>
+      </a>
+      <a class="course-card" data-group="ai" href="/learning/courses/6.S183-A-Practical-Introduction-to-Diffusion-Models/">
+        <div class="course-card__top">
+          <span class="course-card__school">MIT · 6.S183</span>
+          <span class="course-tag">AI</span>
+        </div>
+        <h2 class="course-card__title">A Practical Introduction to Diffusion Models</h2>
+        <p class="course-card__desc">A great introduction to diffusion models</p>
+        <div class="course-card__foot">Spring 2026</div>
+      </a>
+      <a class="course-card" data-group="ai" href="/learning/courses/DeepMind-Reinforcement-Learning/">
+        <div class="course-card__top">
+          <span class="course-card__school">UCL &amp; DeepMind · COMPM050</span>
+          <span class="course-tag">AI</span>
+        </div>
+        <h2 class="course-card__title">Reinforcement Learning</h2>
+        <p class="course-card__desc">A great course by DeepMind on reinforcement learning concepts and applications.</p>
+        <div class="course-card__foot">Spring 2015</div>
+      </a>
+      <a class="course-card" data-group="ai" href="/learning/courses/Mathematical-Foundation-of-Reinforcement-Learning/">
+        <div class="course-card__top">
+          <span class="course-card__school">Westlake University</span>
+          <span class="course-tag">AI</span>
+        </div>
+        <h2 class="course-card__title">Mathematical Foundations of Reinforcement Learning</h2>
+        <p class="course-card__desc">A course on the mathematical foundations underlying reinforcement learning techniques.</p>
+        <div class="course-card__foot">Winter 2022</div>
+      </a>
+      <a class="course-card" data-group="ai" href="/learning/courses/CS231n-Deep-Learning-for-Computer-Vision/">
+        <div class="course-card__top">
+          <span class="course-card__school">Stanford · CS231n</span>
+          <span class="course-tag">AI</span>
+        </div>
+        <h2 class="course-card__title">Deep Learning for Computer Vision</h2>
+        <p class="course-card__desc">A comprehensive course on deep learning techniques for computer vision</p>
+        <div class="course-card__foot">Fall 2025</div>
+      </a>
+      <a class="course-card" data-group="cs" href="/learning/courses/CS50-This-is-CS50x/">
+        <div class="course-card__top">
+          <span class="course-card__school">Harvard · CS50</span>
+          <span class="course-tag course-tag--cs">CS</span>
+        </div>
+        <h2 class="course-card__title">Introduction to Computer Science (CS50x)</h2>
+        <p class="course-card__desc">An intro to coding world</p>
+        <div class="course-card__foot">Summer 2025</div>
+      </a>
+      <a class="course-card" data-group="cs" href="/learning/courses/CS61A-Structure-and-Interpretation-of-Computer-Programs/">
+        <div class="course-card__top">
+          <span class="course-card__school">UC Berkeley · CS61A</span>
+          <span class="course-tag course-tag--cs">CS</span>
+        </div>
+        <h2 class="course-card__title">Structure and Interpretation of Computer Programs</h2>
+        <p class="course-card__desc">An in-depth introduction to computer science principles</p>
+        <div class="course-card__foot">Summer 2025</div>
+      </a>
+      <a class="course-card" data-group="ai" href="/learning/courses/UMich-EECS-498-007-598-005-Deep-Learning-for-Computer-Vision/">
+        <div class="course-card__top">
+          <span class="course-card__school">UMich · EECS 498-007 / 598-005</span>
+          <span class="course-tag">AI</span>
+        </div>
+        <h2 class="course-card__title">Deep Learning for Computer Vision</h2>
+        <p class="course-card__desc">My first deep learning course focusing on computer vision</p>
+        <div class="course-card__foot">Winter 2022</div>
+      </a>
+    </div>
+  </main>
+</body>
+</html>

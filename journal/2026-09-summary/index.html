@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>After Image · Kai Cheng</title>
+  <meta name="description" content="国庆没有动力更新，九月总结迟到了七天 /(ㄒoㄒ)/">
+  <meta name="theme-color" content="#f9fbfb">
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/images/favicon-32x32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon-180x180.png">
+  <script>
+    (function () {
+      var pref = null;
+      try { pref = localStorage.getItem('cyanhaze-theme'); } catch (e) {}
+      document.documentElement.dataset.theme = pref || 'light';
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/assets/home/style.css">
+  <script src="/assets/home/main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <nav class="top-nav top-nav--subpage" aria-label="Primary navigation">
+    <div class="top-nav__inner">
+      <a class="top-nav__brand" href="/">Kai Cheng</a>
+      <div class="top-nav__right">
+        <div class="top-nav__links">
+          <a href="/">Home</a>
+          <a href="/thoughts/">Thoughts</a>
+          <a href="/learning/">Learning</a>
+          <a href="/journal/" class="is-active">Journal</a>
+          <a href="/life/">Life</a>
+        </div>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme" title="Toggle light / dark theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.5"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main" class="page">
+    <header class="subpage-header">
+      <h1 class="subpage-title">After Image</h1>
+      <div class="subpage-meta">2026年9月</div>
+    </header>
+    <article class="prose">
+      <h2>Life</h2>
+<p>国庆没有动力更新，九月总结迟到了七天 /(ㄒoㄒ)/~~</p>
+<p>九月的后半部分在学校平平淡淡地呆了两周，大三的课果然少了很多，不过平时也不怎么用心在绩点上所以感觉对课业压力的变化也不是很深。</p>
+<p>可能九月的重心在赶ICLR上吧。质量很低，今天在看导师的NIPS26的工作感觉做的非常solid，看到我自己的工作只能说惨不忍睹了。没什么想法，只能说走一步算一步吧，虽然说已经做过很久的科研，但是感觉自己的taste依然挺幼稚的，有待打磨。赶ICLR那几天过的比较区，要么在寝室呆上一整天，跑实验也好改论文也罢，总之挺难受的。今年取号数量达到了5w，很难说再过两年论文会不会变成厕纸。但其实也没特别大所谓，因为知道自己的工作和厕纸的区别不是很大。</p>
+<p>某种意义上说这个九月过的过于平淡，对于生活的感知绝大部分都被科研本身所消磨了。在写上面的话的时候竟然不知道有什么可写。</p>
+<h2>Research</h2>
+<p>聊聊RL。一开始我算比较坚定的CV人，各种意义上来说我的几个老板都是做3DV出身的，而我那时候对表征学习又很感兴趣，所以不怎么重视RL。观念的改变可能是源于w+1对RL的极度重视或者其他，总之在开始做robotics之后我开始觉得这是一条不太一样的路，或者说不可避免的一环。在面对training和test无可避免的distribution shift时，在我看来RL似乎是唯一的选择，或者说behavior cloning不足以通向真正的智能。</p>
+<p>之前对AlphaGo的工作有点偏见或者轻视的原因是，我认为AlphaGo只不过是Monte Carlo Tree Search而已，这个怎么可能涌现出真正的intelligence？前两天看到Sutton说，智能的本质不应该只是inference，还必须要有search，这么一看似乎我是错的。可能在我看来答案更贴近于，大家此前做的CV都只是在面对一个静态的问题类似于off policy，当我们真正需要要进入的real world是一个on policy的过程，而这是RL逃离不开的。</p>
+<h2>Learning</h2>
+<p>这个月学的是 UCB 185/285 Deep Reinforcement Learning，是Sergey Levine的强化学习课程。其实今年年初有试着速通一遍RL，但是学的不深，粗浅看了一遍公式如何便过去了。那时候最大的感受只是认为现在的RL无非是Bellman Equation的丑陋推广和神经网络的结合。Sergey的课我还没看完，也不过速通了一遍PPO和SAC之类的常见算法，却感觉RL似乎还有另一番风味。很精彩的一门课，可能在对RL的认知上会有比较好的深入。</p>
+<h2>Movies</h2>
+<ul>
+<li>
+<p><strong>杀死比尔 Kill Bill: 血色全传</strong> <em>Quentin Tarantino</em></p>
+<p>依然比较痴迷昆汀的味道。之前的主色调一直偏向于文艺片，杀死比尔算是我第一部看的B级片。纯粹的血腥与暴力，西部牛仔+日式动画+中国传统的超级大杂烩，非常喜欢。两部加起来接近四个小时，中间有将近20min的intermission，颅内高潮了。</p>
+<blockquote>
+<p>Revenge is a dish best served cold.</p>
+<p>Wiggle your big toe.</p>
+<p>应该是木头害怕你的手，而不是你的手害怕木头。</p>
+</blockquote>
+</li>
+<li>
+<p><strong>千与千寻</strong> <em>宫崎骏</em></p>
+<p>很经典的宫崎骏电影了，之前总是听说却没怎么看过。看了之后和我的想象完全不太一样。</p>
+<blockquote>
+<p>不要吃太胖哟，会被杀掉的！</p>
+<p>发生过的事情，是不会忘记的。</p>
+<p>我真正的名字叫千寻。</p>
+</blockquote>
+</li>
+<li>
+<p><strong>奥德赛</strong> <em>Christopher Nolan</em></p>
+<p>很爆米花的电影，但是除了这个缺点，Nolan的审美完全优雅，除了最后那段打斗戏有点不太喜欢之外其他都很好。奥德赛里面的风景很符合我对北欧风光的幻想，这点可以给满分。很喜欢这类北欧神话的改编。</p>
+<blockquote>
+<p>The clearest view of a man is from below.</p>
+<p>We desecrated everything sacred between men. Made a hunt out of a battle. To burn the walls of Troy is to burn the whole world, including his home.</p>
+<p>You must lean into the storm. Give yourself to Poseidon, and take your punishment.</p>
+<p>You're not always going to be the strongest or the fastest, so be the smartest.</p>
+<p>Do you talk to ants?</p>
+</blockquote>
+</li>
+</ul>
+<h2>Reading</h2>
+<p>又没怎么读过书……惭愧ing</p>
+<h2>Music</h2>
+<h4>After Image</h4>
+<blockquote>
+<p>很喜欢的一首歌，</p>
+<p>toe保佑我accept……</p>
+</blockquote>
+<h2>Moments</h2>
+<figure><img src="/_journal/Figures26/9%20%281%29.jpg" alt="" loading="lazy" decoding="async"></figure>
+<p>Kill Bill：The Whole Bloody Affair</p>
+<p>Rating: 9/10
+Confidence: 4
+Recommendation: Strong Accept</p>
+<figure><img src="/_journal/Figures26/9%20%282%29.jpg" alt="" loading="lazy" decoding="async"></figure>
+<p><s>温州百灵鸟</s>x巧克力工厂√</p>
+<figure><img src="/_journal/Figures26/9%20%283%29.jpg" alt="" loading="lazy" decoding="async"></figure>
+<p>波兰首都是上海</p>
+<figure><img src="/_journal/Figures26/9%20%284%29.jpg" alt="" loading="lazy" decoding="async"></figure>
+<p>和稚晖君合影中……</p>
+<figure><img src="/_journal/Figures26/9%20%285%29.jpg" alt="" loading="lazy" decoding="async"></figure>
+<p>suki松鼠</p>
+<figure><img src="/_journal/Figures26/9%20%286%29.jpg" alt="" loading="lazy" decoding="async"></figure>
+<p><s>你喝不过我你信吗</s></p>
+<blockquote>
+<p>Summer has come and passed</p>
+<p>The innocent can never last</p>
+<p>Wake me up when September ends</p>
+<p><s>你的歌单再小众再高级等到九月三十号你能忍住不在朋友圈发一首Wake Me up When September Ends？</s></p>
+</blockquote>
+<h4>Anyways，ICLR投完了，九月结束了，我的夏天也结束了。</h4>
+<h2>谢谢你们！</h2>
+
+    </article>
+    <nav class="post-nav" aria-label="Post navigation">
+<a class="post-nav__item" href="/journal/2026-10-summary/"><span class="post-nav__label">&larr; Newer</span><span class="post-nav__title">Kiss In October</span></a>
+<a class="post-nav__item post-nav__item--next" href="/journal/2026-08-summary/"><span class="post-nav__label">Older &rarr;</span><span class="post-nav__title">Do You Think I&#x27;m Pretty</span></a>
+</nav>
+  </main>
+</body>
+</html>

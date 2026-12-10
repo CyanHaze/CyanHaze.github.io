@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Git · Toolbox · Kai Cheng</title>
+  <meta name="description" content="配置用户名: git config --global user.name &quot;Your Name&quot;">
+  <meta name="theme-color" content="#f9fbfb">
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/images/favicon-32x32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon-180x180.png">
+  <script>
+    (function () {
+      var pref = null;
+      try { pref = localStorage.getItem('cyanhaze-theme'); } catch (e) {}
+      document.documentElement.dataset.theme = pref || 'light';
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/assets/home/style.css">
+  <script src="/assets/home/main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <nav class="top-nav top-nav--subpage" aria-label="Primary navigation">
+    <div class="top-nav__inner">
+      <a class="top-nav__brand" href="/">Kai Cheng</a>
+      <div class="top-nav__right">
+        <div class="top-nav__links">
+          <a href="/">Home</a>
+          <a href="/thoughts/">Thoughts</a>
+          <a href="/learning/">Learning</a>
+          <a href="/journal/">Journal</a>
+          <a href="/life/" class="is-active">Life</a>
+        </div>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme" title="Toggle light / dark theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.5"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main" class="page">
+    <header class="subpage-header">
+      <h1 class="subpage-title">Git</h1>
+      <p class="subpage-lead">Git Command</p>
+    </header>
+    <article class="prose">
+      <ul>
+<li><strong>配置用户名</strong>: <code>git config --global user.name &quot;Your Name&quot;</code></li>
+<li><strong>配置邮箱</strong>: <code>git config --global user.email &quot;email@example.com&quot;</code></li>
+<li><strong>初始化仓库</strong>: <code>git init</code></li>
+<li><strong>克隆远程仓库</strong>: <code>git clone &lt;url&gt;</code></li>
+<li><strong>查看当前状态</strong>: <code>git status</code></li>
+<li><strong>添加指定文件到暂存区</strong>: <code>git add &lt;file&gt;</code></li>
+<li><strong>添加所有修改到暂存区</strong>: <code>git add .</code></li>
+<li><strong>提交更改并附带信息</strong>: <code>git commit -m &quot;message&quot;</code></li>
+<li><strong>查看提交历史</strong>: <code>git log</code></li>
+<li><strong>查看精简的提交历史</strong>: <code>git log --oneline</code></li>
+<li><strong>查看远程仓库地址</strong>: <code>git remote -v</code></li>
+<li><strong>添加远程仓库</strong>: <code>git remote add origin &lt;url&gt;</code></li>
+<li><strong>拉取远程代码并合并</strong>: <code>git pull origin master</code></li>
+<li><strong>推送到远程主分支</strong>: <code>git push origin master</code></li>
+<li><strong>创建新分支</strong>: <code>git branch &lt;branch-name&gt;</code></li>
+<li><strong>切换分支</strong>: <code>git checkout &lt;branch-name&gt;</code></li>
+<li><strong>创建并切换到新分支</strong>: <code>git checkout -b &lt;branch-name&gt;</code></li>
+<li><strong>合并分支到当前分支</strong>: <code>git merge &lt;branch-name&gt;</code></li>
+<li><strong>撤销工作区的修改 (慎用)</strong>: <code>git restore &lt;file&gt;</code></li>
+<li><strong>设置全局 HTTP 代理</strong>: <code>git config --global http.proxy http://127.0.0.1:7890</code></li>
+<li><strong>取消全局 HTTP 代理</strong>: <code>git config --global --unset http.proxy</code></li>
+</ul>
+
+    </article>
+  </main>
+</body>
+</html>

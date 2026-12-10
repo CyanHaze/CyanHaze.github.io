@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ROS2 · Toolbox · Kai Cheng</title>
+  <meta name="description" content="编译整个工作空间: colcon build">
+  <meta name="theme-color" content="#f9fbfb">
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/images/favicon-32x32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon-180x180.png">
+  <script>
+    (function () {
+      var pref = null;
+      try { pref = localStorage.getItem('cyanhaze-theme'); } catch (e) {}
+      document.documentElement.dataset.theme = pref || 'light';
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/assets/home/style.css">
+  <script src="/assets/home/main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <nav class="top-nav top-nav--subpage" aria-label="Primary navigation">
+    <div class="top-nav__inner">
+      <a class="top-nav__brand" href="/">Kai Cheng</a>
+      <div class="top-nav__right">
+        <div class="top-nav__links">
+          <a href="/">Home</a>
+          <a href="/thoughts/">Thoughts</a>
+          <a href="/learning/">Learning</a>
+          <a href="/journal/">Journal</a>
+          <a href="/life/" class="is-active">Life</a>
+        </div>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme" title="Toggle light / dark theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.5"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main" class="page">
+    <header class="subpage-header">
+      <h1 class="subpage-title">ROS2</h1>
+      <p class="subpage-lead">ROS 2 Command</p>
+    </header>
+    <article class="prose">
+      <h3>📦 Workspace &amp; Build (工作空间与编译)</h3>
+<ul>
+<li><strong>编译整个工作空间</strong>: <code>colcon build</code></li>
+<li><strong>编译指定功能包</strong>: <code>colcon build --packages-select &lt;package_name&gt;</code></li>
+<li><strong>编译并显示日志 (调试用)</strong>: <code>colcon build --symlink-install</code></li>
+<li><strong>加载环境变量 (必做)</strong>: <code>source install/setup.bash</code> (Linux) 或 <code>call install/setup.bat</code> (Windows)</li>
+<li><strong>检查依赖是否安装</strong>: <code>rosdep install -i --from-path src --rosdistro humble -y</code></li>
+</ul>
+<h3>🚀 Execution (运行与启动)</h3>
+<ul>
+<li><strong>运行单个节点</strong>: <code>ros2 run &lt;package_name&gt; &lt;executable_name&gt;</code>
+<ul>
+<li><em>例: <code>ros2 run demo_nodes_cpp talker</code></em></li>
+</ul>
+</li>
+<li><strong>运行启动文件 (Launch)</strong>: <code>ros2 launch &lt;package_name&gt; &lt;launch_file_name&gt;</code>
+<ul>
+<li><em>例: <code>ros2 launch nav2_bringup navigation_launch.py</code></em></li>
+</ul>
+</li>
+<li><strong>查看当前运行的所有节点</strong>: <code>ros2 node list</code></li>
+<li><strong>查看特定节点的详细信息</strong>: <code>ros2 node info &lt;node_name&gt;</code></li>
+</ul>
+<h3>📡 Topics (话题)</h3>
+<ul>
+<li><strong>列出所有话题</strong>: <code>ros2 topic list</code></li>
+<li><strong>查看话题数据内容 (实时)</strong>: <code>ros2 topic echo &lt;topic_name&gt;</code>
+<ul>
+<li><em>场景: 检查摄像头有没有数据，或者雷达数据是否正常。</em></li>
+</ul>
+</li>
+<li><strong>查看话题发布频率</strong>: <code>ros2 topic hz &lt;topic_name&gt;</code>
+<ul>
+<li><em>场景: 机器人卡顿？检查一下控制指令是不是从 30Hz 掉到了 1Hz。</em></li>
+</ul>
+</li>
+<li><strong>查看话题的消息类型</strong>: <code>ros2 topic type &lt;topic_name&gt;</code></li>
+<li><strong>查看话题详细信息 (发布者/订阅者数量)</strong>: <code>ros2 topic info &lt;topic_name&gt;</code></li>
+<li><strong>手动发布一条指令 (测试用)</strong>: <code>ros2 topic pub &lt;topic_name&gt; &lt;msg_type&gt; &quot;&lt;args&gt;&quot;</code>
+<ul>
+<li><em>例: 给小车发个速度 <code>ros2 topic pub /cmd_vel geometry_msgs/msg/Twist &quot;{linear: {x: 0.2}, angular: {z: 0.0}}&quot;</code></em></li>
+</ul>
+</li>
+</ul>
+<h3>📨 Interfaces &amp; Services (消息类型与服务)</h3>
+<ul>
+<li><strong>列出所有服务</strong>: <code>ros2 service list</code></li>
+<li><strong>手动调用服务</strong>: <code>ros2 service call &lt;service_name&gt; &lt;service_type&gt; &quot;&lt;args&gt;&quot;</code>
+<ul>
+<li><em>场景: 手动重置仿真环境，或请求机器人归零。</em></li>
+</ul>
+</li>
+<li><strong>查看消息结构定义</strong>: <code>ros2 interface show &lt;msg_type&gt;</code>
+<ul>
+<li><em>场景: 忘了 <code>Twist</code> 消息里是叫 <code>x</code> 还是 <code>linear.x</code>？用这个查。</em></li>
+</ul>
+</li>
+</ul>
+<h3>🛠 Tools (调试工具)</h3>
+<ul>
+<li><strong>启动可视化工具</strong>: <code>rviz2</code>
+<ul>
+<li><em>场景: 具身智能的“眼睛”，用来显示激光雷达点云、摄像头图像、机器人模型 TF。</em></li>
+</ul>
+</li>
+<li><strong>录制数据包 (Bag)</strong>: <code>ros2 bag record -a</code> (录制所有话题)</li>
+<li><strong>录制指定话题</strong>: <code>ros2 bag record &lt;topic1&gt; &lt;topic2&gt;</code></li>
+<li><strong>回放数据包</strong>: <code>ros2 bag play &lt;bag_file&gt;</code></li>
+<li><strong>查看 TF 坐标变换树</strong>: <code>ros2 run tf2_tools view_frames</code>
+<ul>
+<li><em>场景: 机器人手臂散架了？检查 TF 树看各个关节坐标系连接对不对。</em></li>
+</ul>
+</li>
+</ul>
+
+    </article>
+  </main>
+</body>
+</html>

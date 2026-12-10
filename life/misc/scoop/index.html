@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scoop · Toolbox · Kai Cheng</title>
+  <meta name="description" content="安装软件包: scoop install">
+  <meta name="theme-color" content="#f9fbfb">
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/images/favicon-32x32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon-180x180.png">
+  <script>
+    (function () {
+      var pref = null;
+      try { pref = localStorage.getItem('cyanhaze-theme'); } catch (e) {}
+      document.documentElement.dataset.theme = pref || 'light';
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/assets/home/style.css">
+  <script src="/assets/home/main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <nav class="top-nav top-nav--subpage" aria-label="Primary navigation">
+    <div class="top-nav__inner">
+      <a class="top-nav__brand" href="/">Kai Cheng</a>
+      <div class="top-nav__right">
+        <div class="top-nav__links">
+          <a href="/">Home</a>
+          <a href="/thoughts/">Thoughts</a>
+          <a href="/learning/">Learning</a>
+          <a href="/journal/">Journal</a>
+          <a href="/life/" class="is-active">Life</a>
+        </div>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme" title="Toggle light / dark theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.5"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main" class="page">
+    <header class="subpage-header">
+      <h1 class="subpage-title">Scoop</h1>
+      <p class="subpage-lead">Scoop Command</p>
+    </header>
+    <article class="prose">
+      <ul>
+<li>安装软件包: <code>scoop install &lt;package&gt;</code></li>
+<li>更新软件包: <code>scoop update &lt;package&gt;</code></li>
+<li>卸载软件包: <code>scoop uninstall &lt;package&gt;</code></li>
+<li>查找软件包: <code>scoop search &lt;package&gt;</code></li>
+<li>列出已安装的软件包: <code>scoop list</code></li>
+<li>更新已安装的所有软件包 ：<code>scoop update --all</code></li>
+<li>更新 Scoop: <code>scoop update</code></li>
+<li>查看软件包信息: <code>scoop info &lt;package&gt;</code></li>
+<li>列出所有软件桶: <code>scoop bucket list</code></li>
+<li>添加一个软件桶: <code>scoop bucket add &lt;bucket&gt;</code></li>
+<li>移除一个软件桶: <code>scoop bucket remove &lt;bucket&gt;</code></li>
+<li>清理旧版本软件（保留当前版本: <code>scoop cleanup *</code></li>
+<li>清除下载缓存: <code>scoop cache rm &lt;package&gt;</code></li>
+<li>清除所有下载缓存: <code>scoop cache rm *</code></li>
+<li>一键完成清理旧版本软件和消除所有缓存：<code>scoop cleanup * &amp;&amp; scoop cache rm *</code></li>
+<li>查看可清理的旧版本：<code>scoop cleanup --dry-run *</code></li>
+<li>查看缓存内容：<code>scoop cache list</code></li>
+</ul>
+
+    </article>
+  </main>
+</body>
+</html>

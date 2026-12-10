@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thoughts · Kai Cheng</title>
+  <meta name="description" content="Kai Cheng&#x27;s research notes and reflections on physical representation, world models, and robotics.">
+  <meta name="theme-color" content="#f9fbfb">
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/images/favicon-32x32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon-180x180.png">
+  <script>
+    (function () {
+      var pref = null;
+      try { pref = localStorage.getItem('cyanhaze-theme'); } catch (e) {}
+      document.documentElement.dataset.theme = pref || 'light';
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/assets/home/style.css">
+  <script src="/assets/home/main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <nav class="top-nav top-nav--subpage" aria-label="Primary navigation">
+    <div class="top-nav__inner">
+      <a class="top-nav__brand" href="/">Kai Cheng</a>
+      <div class="top-nav__right">
+        <div class="top-nav__links">
+          <a href="/">Home</a>
+          <a href="/thoughts/" class="is-active">Thoughts</a>
+          <a href="/learning/">Learning</a>
+          <a href="/journal/">Journal</a>
+          <a href="/life/">Life</a>
+        </div>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme" title="Toggle light / dark theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.5"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main" class="page">
+    <header class="subpage-header">
+      <h1 class="subpage-title">Thoughts</h1>
+    </header>
+
+    <section aria-label="Essays">
+      <div class="essay-cards">
+        <a class="essay-card" href="/thoughts/understanding-generation/">
+          <span class="essay-card__date">2026-04-29</span>
+          <h2 class="essay-card__title">Understanding is the Mainline of AGI</h2>
+          <p class="essay-card__excerpt">It is the Understanding instead of Generation really makes sense in Computer Vision</p>
+        </a>
+        <a class="essay-card" href="/thoughts/video-to-dynamics/">
+          <span class="essay-card__date">2026-04-29</span>
+          <h2 class="essay-card__title">From Video-based to Dynamics-based</h2>
+          <p class="essay-card__excerpt">Reflections on the transition from video-based to dynamics-based world models and the implications for physical representation in 3D vision research.</p>
+        </a>
+        <a class="essay-card" href="/thoughts/physical-representation/">
+          <span class="essay-card__date">2026-04-20</span>
+          <h2 class="essay-card__title">Towards a Better Physical Representation</h2>
+          <p class="essay-card__excerpt">Rethinking physical representation in 3D vision beyond reconstruction and explicit simulation, toward interaction-driven and dynamics-aware understanding.</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="talks-heading" style="margin-top: 2.2rem;">
+      <div class="section__header">
+        <h2 class="section__title" id="talks-heading">Recommended Talks &amp; Interviews</h2>
+      </div>
+      <ul class="talk-list">
+        <li><strong>Danfei Xu</strong>: <a href="https://youtu.be/__P5yygfRRQ?si=sAbUdhtjCZUiaTl-" target="_blank" rel="noopener noreferrer">Human Data, Behavior Cloning, Robot GPT-3, Full Stack, EgoMimic, Teleoperation, UMI</a></li>
+        <li><strong>Dr. Kaiming He (2023 Future Science Prize Laureate Lecture)</strong>: <a href="https://youtu.be/jEeL5Gf4vkk?si=gYxtTGiPF--B7oAC" target="_blank" rel="noopener noreferrer">Deep Residual Learning and How It Shaped the AI Landscape</a></li>
+        <li><strong>Saining Xie (7-hour marathon interview)</strong>: <a href="https://youtu.be/rIwgZWzUKm8?si=r3SJXHlQnjWWR9f3" target="_blank" rel="noopener noreferrer">World Models, AMI Labs, Yann LeCun, Fei-Fei Li, and 42</a></li>
+        <li><strong>Randy Pausch&#x27;s Last Lecture</strong>: <a href="https://youtu.be/ji5_MqicxSo?si=DLRUBDpBVmGtprYA" target="_blank" rel="noopener noreferrer">Achieving Your Childhood Dreams</a></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

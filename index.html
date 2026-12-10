@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kai Cheng</title>
+  <meta name="description" content="Kai Cheng — Undergraduate at Zhejiang University. Research on robot learning, dexterous manipulation, hand-object interaction, and 3D vision.">
+  <meta name="theme-color" content="#f9fbfb">
+  <link rel="canonical" href="https://cyanhaze.github.io/">
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/images/favicon-32x32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon-180x180.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kai Cheng">
+  <meta property="og:description" content="Robotics, dexterous manipulation, and 3D vision.">
+  <meta property="og:url" content="https://cyanhaze.github.io/">
+  <meta property="og:image" content="https://cyanhaze.github.io/images/avatar.png">
+
+  <script>
+    (function () {
+      var pref = null;
+      try { pref = localStorage.getItem('cyanhaze-theme'); } catch (e) {}
+      document.documentElement.dataset.theme = pref || 'light';
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/assets/home/style.css">
+  <script src="/assets/home/main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <nav class="top-nav" aria-label="Primary navigation">
+    <div class="top-nav__inner">
+      <a class="top-nav__brand" href="#top">Kai Cheng</a>
+      <div class="top-nav__right">
+        <div class="top-nav__links">
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="/thoughts/">Thoughts</a>
+          <a href="/learning/">Learning</a>
+          <a href="/journal/">Journal</a>
+          <a href="/life/">Life</a>
+        </div>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme" title="Toggle light / dark theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.5"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main" class="page">
+    <!-- Hero -->
+    <header class="hero">
+      <div class="hero__text">
+        <h1 class="hero__name">
+          Kai Cheng<span class="hero__handle">@CyanHaze</span>
+        </h1>
+        <p class="hero__subtitle">Undergraduate in Mechanical Engineering &middot; Zhejiang University</p>
+        <div class="hero__email-row">
+          <button type="button" id="email-copy" class="email-copy" data-u="chengkai" data-h="zju.edu.cn" title="Click to copy email">
+            <span>chengkai [at] zju [dot] edu [dot] cn</span>
+            <span class="email-copy__hint" aria-live="polite">Copy</span>
+          </button>
+        </div>
+
+        <nav class="social-links" aria-label="Profile links">
+          <a class="social-pill social-pill--primary" href="/files/CV.pdf" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6Z"/>
+              <path d="M14 2v6h6M8 13h8M8 17h6"/>
+            </svg>
+            <span>CV</span>
+          </a>
+
+          <a class="social-pill" href="https://github.com/CyanHaze" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 19c-4 1-4-2-6-2m12 5v-4c0-1 .1-2-1-3 3-.3 6-1.5 6-5 0-1.3-.4-2.5-1.2-3.5.1-1 .1-2-.2-3-1.6 0-2.8.8-3.6 1.3a12 12 0 0 0-6 0C7.8 4 6.6 3.5 5 3.5c-.3 1-.3 2-.2 3A5.5 5.5 0 0 0 3.5 10c0 3.5 3 4.7 6 5-.8.8-1 1.5-1 3v4"/>
+            </svg>
+            <span>GitHub</span>
+          </a>
+
+          <a class="social-pill" href="https://x.com/CyanHazeCK" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+            </svg>
+            <span>X</span>
+          </a>
+
+          <button type="button" id="wechat-trigger" class="social-pill" aria-haspopup="dialog" aria-controls="wechat-modal">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M13 14c-1 .5-2 .7-3 .7l-3-.3-3 2 .6-3C3 12.3 2 10.6 2 8.8 2 5.6 5.6 3 10 3s8 2.6 8 5.8"/>
+              <path d="M15 10c4 0 7 2.2 7 5 0 1.6-.9 3-2.5 4l.5 2.5-2.5-1.8-2.5.3c-4 0-7-2.2-7-5s3-5 7-5Z"/>
+              <path d="M7 8h.01M12 8h.01M12 15h.01M17 15h.01"/>
+            </svg>
+            <span>WeChat</span>
+          </button>
+
+          <a class="social-pill" href="mailto:chengkai@zju.edu.cn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="2"/>
+              <path d="m3 6 9 7 9-7"/>
+            </svg>
+            <span>Email</span>
+          </a>
+        </nav>
+      </div>
+
+      <figure class="hero__avatar">
+        <img src="/images/avatar.png" width="352" height="352" alt="Kai Cheng avatar" fetchpriority="high">
+      </figure>
+    </header>
+
+    <!-- Biography -->
+    <section class="bio" id="about" aria-label="Biography">
+      <p>
+        Hi! I am a third-year undergraduate student at
+        <a href="https://www.zju.edu.cn/english/" target="_blank" rel="noopener noreferrer">Zhejiang University (ZJU)</a>,
+        majoring in Mechanical Engineering (expected graduation: June 2028).
+      </p>
+      <p>
+        My research interests lie in <span class="topic">robot learning</span>,
+        <span class="topic">dexterous manipulation</span>,
+        <span class="topic">hand-object interaction</span>, and
+        <span class="topic">3D visual &amp; physical representations</span>.
+        I am particularly interested in how visual and physical representations can support generalizable robot manipulation in the real world.
+      </p>
+      <p>
+        Since November 2026, I have been a research intern at
+        <a href="https://www.kinetixai.tech/en" target="_blank" rel="noopener noreferrer">Kinetix AI</a> &amp;
+        <a href="https://mmlab.hk/" target="_blank" rel="noopener noreferrer">HKU MMLab</a>,
+        mentored by Yanming Shao and Prof. <a href="https://luoping.me/" target="_blank" rel="noopener noreferrer">Ping Luo</a>.
+        At ZJU, I also work on 3D vision-based dexterous manipulation and hand-object interaction at
+        <a href="https://aim-uofa.github.io/" target="_blank" rel="noopener noreferrer">AIM Lab</a> with
+        Prof. <a href="https://stan-haochen.github.io/" target="_blank" rel="noopener noreferrer">Hao Chen</a>.
+        Previously, I worked at
+        <a href="https://yiyiliao.github.io/xdlab/" target="_blank" rel="noopener noreferrer">X-D Lab</a> (Prof. <a href="https://yiyiliao.github.io/" target="_blank" rel="noopener noreferrer">Yiyi Liao</a>)
+        and <a href="https://github.com/zju3dv" target="_blank" rel="noopener noreferrer">ZJU3DV</a> (Prof. <a href="https://zhpcui.github.io/" target="_blank" rel="noopener noreferrer">Zhaopeng Cui</a>).
+        Besides robotics, I have a long-standing interest in mathematics and am exploring <strong>Lean 4</strong> and formal verification.
+      </p>
+      <p class="bio__callout">
+        I am seeking Ph.D. opportunities for Fall 2028 and would be glad to connect about research and potential collaborations.
+      </p>
+    </section>
+
+    <!-- News -->
+    <section class="section" id="news" aria-labelledby="news-heading">
+      <div class="section__header">
+        <h2 class="section__title" id="news-heading">News</h2>
+      </div>
+      <ul class="news-list">
+        <li class="news-item">
+          <span class="news-date">Nov 2026</span>
+          <div class="news-body">Joined <strong>Kinetix AI &amp; HKU MMLab</strong> as a Research Intern with Prof. <a href="https://luoping.me/" target="_blank" rel="noopener noreferrer">Ping Luo</a>.</div>
+        </li>
+        <li class="news-item">
+          <span class="news-date">Jun 2026</span>
+          <div class="news-body">Open-sourced <a href="https://github.com/CyanHaze/Awesome-Dexterous-Hands" target="_blank" rel="noopener noreferrer"><strong>Awesome Dexterous Hands</strong></a>, a curated map of dexterous robotic hands and HOI manipulation.</div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Research Experience -->
+    <section class="section" id="experience" aria-labelledby="experience-heading">
+      <div class="section__header">
+        <h2 class="section__title" id="experience-heading">Research Experience</h2>
+      </div>
+
+      <div class="exp-list">
+        <article class="exp-item">
+          <div class="exp-logo">
+            <img src="/images/ResearchExperience/kinetixai-logo.svg" alt="Kinetix AI logo" loading="lazy">
+          </div>
+          <div class="exp-body">
+            <div class="exp-top">
+              <h3 class="exp-title">
+                <a href="https://www.kinetixai.tech/en" target="_blank" rel="noopener noreferrer">Kinetix AI</a>
+              </h3>
+              <span class="exp-period">Nov 2026 &ndash; Present</span>
+            </div>
+            <p class="exp-meta">
+              Research Intern &middot; Advised by Prof. <a href="https://luoping.me/" target="_blank" rel="noopener noreferrer">Ping Luo</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="exp-item">
+          <div class="exp-logo">
+            <img src="/images/ResearchExperience/hku_mmlab_logo.png" alt="HKU MMLab logo" loading="lazy">
+          </div>
+          <div class="exp-body">
+            <div class="exp-top">
+              <h3 class="exp-title">
+                <a href="https://mmlab.hk/" target="_blank" rel="noopener noreferrer">HKU MMLab</a>
+                <span class="exp-inst">&middot; The University of Hong Kong</span>
+              </h3>
+              <span class="exp-period">Nov 2026 &ndash; Present</span>
+            </div>
+            <p class="exp-meta">
+              Research Intern &middot; Advised by Prof. <a href="https://luoping.me/" target="_blank" rel="noopener noreferrer">Ping Luo</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="exp-item">
+          <div class="exp-logo">
+            <img src="/images/ResearchExperience/aimlab_logo.png" alt="AIM Lab logo" loading="lazy">
+          </div>
+          <div class="exp-body">
+            <div class="exp-top">
+              <h3 class="exp-title">
+                <a href="https://aim-uofa.github.io/" target="_blank" rel="noopener noreferrer">AIM Lab, CAD&amp;CG Lab</a>
+                <span class="exp-inst">&middot; Zhejiang University</span>
+              </h3>
+              <span class="exp-period">Mar 2026 &ndash; Present</span>
+            </div>
+            <p class="exp-meta">
+              Research Intern &middot; Advised by Prof. <a href="https://stan-haochen.github.io/" target="_blank" rel="noopener noreferrer">Hao Chen</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="exp-item">
+          <div class="exp-logo">
+            <img src="/images/ResearchExperience/xdlab_logo.jpg" alt="X-Dimensional Representations Lab logo" loading="lazy">
+          </div>
+          <div class="exp-body">
+            <div class="exp-top">
+              <h3 class="exp-title">
+                <a href="https://yiyiliao.github.io/xdlab/" target="_blank" rel="noopener noreferrer">X-Dimensional Representations Lab</a>
+                <span class="exp-inst">&middot; Zhejiang University</span>
+              </h3>
+              <span class="exp-period">May 2026 &ndash; Dec 2026</span>
+            </div>
+            <p class="exp-meta">
+              Research Intern &middot; Advised by Prof. <a href="https://yiyiliao.github.io/" target="_blank" rel="noopener noreferrer">Yiyi Liao</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="exp-item">
+          <div class="exp-logo">
+            <img src="/images/ResearchExperience/cadcglab_logo.jpg" alt="Zhejiang University CAD&amp;CG Lab logo" loading="lazy">
+          </div>
+          <div class="exp-body">
+            <div class="exp-top">
+              <h3 class="exp-title">
+                <a href="https://github.com/zju3dv" target="_blank" rel="noopener noreferrer">ZJU3DV, CAD&amp;CG Lab</a>
+                <span class="exp-inst">&middot; Zhejiang University</span>
+              </h3>
+              <span class="exp-period">Sep 2025 &ndash; Feb 2026</span>
+            </div>
+            <p class="exp-meta">
+              Research Intern &middot; Advised by Prof. <a href="https://zhpcui.github.io/" target="_blank" rel="noopener noreferrer">Zhaopeng Cui</a>
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Selected Projects -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="section__header">
+        <h2 class="section__title" id="projects-heading">Selected Projects</h2>
+      </div>
+
+      <div class="project-list">
+        <article class="project-card">
+          <a class="project-thumb" href="/projects/doin-it-right/">
+            <img src="/projects/doin-it-right/assets/cover.jpg" width="1200" height="630" alt="Doin' it Right: In-Context Dexterous Manipulation" loading="lazy">
+          </a>
+          <div class="project-body">
+            <div class="project-title-row">
+              <h3 class="project-title"><a href="/projects/doin-it-right/">Doin' it Right</a></h3>
+              <span class="project-year">Nov 2026</span>
+            </div>
+            <p class="project-desc">
+              In-context dexterous manipulation from a single numerical demonstration, evaluated across three HandsOn tasks with demonstration and state-component ablations.
+            </p>
+            <div class="project-links">
+              <a class="tag-btn" href="/projects/doin-it-right/">Project Page</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <a class="project-thumb" href="/projects/DexJiT/">
+            <img src="/projects/DexJiT/assets/cover.png" width="1200" height="630" alt="DexJiT: Dexterous Motion Generation" loading="lazy">
+          </a>
+          <div class="project-body">
+            <div class="project-title-row">
+              <h3 class="project-title"><a href="/projects/DexJiT/">DexJiT: Dexterous Motion Generation</a></h3>
+              <span class="project-year">Oct 2026</span>
+            </div>
+            <p class="project-desc">
+              Comparing clean-motion (x), velocity (v), and noise (&epsilon;) prediction targets for bimanual dexterous motion generation on HandX.
+            </p>
+            <div class="project-links">
+              <a class="tag-btn" href="/projects/DexJiT/">Project Page</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <a class="project-thumb" href="https://github.com/CyanHaze/Awesome-Dexterous-Hands" target="_blank" rel="noopener noreferrer">
+            <img src="/projects/Awesome-Dexterous-Hands/cover.png" alt="Awesome Dexterous Hands research map" loading="lazy">
+          </a>
+          <div class="project-body">
+            <div class="project-title-row">
+              <h3 class="project-title">
+                <a href="https://github.com/CyanHaze/Awesome-Dexterous-Hands" target="_blank" rel="noopener noreferrer">Awesome Dexterous Hands</a>
+              </h3>
+              <span class="project-year">Jun 2026</span>
+            </div>
+            <p class="project-desc">
+              A curated nine-category open-source research map of dexterous robotic hands — hardware, HOI reconstruction, retargeting, tactile sensing, benchmarks, and learning.
+            </p>
+            <div class="project-links">
+              <a class="tag-btn" href="https://github.com/CyanHaze/Awesome-Dexterous-Hands" target="_blank" rel="noopener noreferrer">
+                <span>GitHub</span>
+                <span class="gh-stars" data-gh-repo="CyanHaze/Awesome-Dexterous-Hands" hidden>
+                  <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></svg>
+                  <span class="gh-stars-count"></span>
+                </span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section" id="education" aria-labelledby="education-heading">
+      <div class="section__header">
+        <h2 class="section__title" id="education-heading">Education</h2>
+      </div>
+      <div class="edu-item">
+        <div class="exp-logo">
+          <img src="/images/ResearchExperience/cadcglab_logo.jpg" alt="Zhejiang University crest" loading="lazy">
+        </div>
+        <div class="exp-body">
+          <div class="exp-top">
+            <h3 class="exp-title">Zhejiang University</h3>
+            <span class="exp-period">Aug 2024 &ndash; Jun 2028 (Expected)</span>
+          </div>
+          <p class="exp-meta">B.Eng. in Mechanical Engineering &middot; School of Mechanical Engineering</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Beyond Research -->
+    <section class="section" id="beyond" aria-labelledby="beyond-heading">
+      <div class="section__header">
+        <h2 class="section__title" id="beyond-heading">Beyond Research</h2>
+      </div>
+      <ul class="beyond-emoji-list">
+        <li>🎸 <strong>Music.</strong> Math-Rock, Post-Rock, Midwest Emo, and Fusion Jazz — aspiring to form a band and create my own music (<a href="/life/music/">Music</a>).</li>
+        <li>🎬 <strong>Films.</strong> Watching films in my leisure time; Bi Gan and Christopher Nolan are my favorite directors (<a href="/life/movies/">Movies</a>).</li>
+        <li>📚 <strong>Reading.</strong> Enjoy reading novels and essays during my free time (<a href="/life/reading/">Reading</a>).</li>
+        <li>💬 <strong>Campus.</strong> Follow my CC98 account <a href="https://www.cc98.org/user/id/778349" target="_blank" rel="noopener noreferrer">BinaryRock@CC98</a> (ZJU network required).</li>
+      </ul>
+
+      <aside class="motto-box" aria-label="Two Questions of Chu Kochen">
+        <p class="motto-box__label">Two Questions of Chu Kochen</p>
+        <dl>
+          <div>
+            <dt>What have you come to ZJU for?</dt>
+            <dd>To learn, to explore, to live, and to love.</dd>
+          </div>
+          <div>
+            <dt>What kind of person will you become after graduation?</dt>
+            <dd>Perhaps a researcher, an engineer, or a musician — or a blend of all three. Regardless of the title, I strive to become a better version of myself, and leave the rest for my future self to answer.</dd>
+          </div>
+        </dl>
+      </aside>
+    </section>
+  </main>
+
+  <!-- WeChat QR Modal -->
+  <div class="modal" id="wechat-modal" hidden>
+    <div class="modal__backdrop" data-close-modal="true"></div>
+    <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="wechat-modal-title">
+      <div class="modal__head">
+        <span class="modal__title" id="wechat-modal-title">WeChat</span>
+        <button type="button" class="modal__close" data-close-modal="true" aria-label="Close WeChat QR">&times;</button>
+      </div>
+      <img data-src="/images/WeChat.jpg" alt="Kai Cheng WeChat QR code" decoding="async">
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mathematical Foundations for Data Analysis · Textbooks · Kai Cheng</title>
+  <meta name="description" content="A great book covering the mathematical foundations necessary for data analysis.">
+  <meta name="theme-color" content="#f9fbfb">
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/images/favicon-32x32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon-180x180.png">
+  <script>
+    (function () {
+      var pref = null;
+      try { pref = localStorage.getItem('cyanhaze-theme'); } catch (e) {}
+      document.documentElement.dataset.theme = pref || 'light';
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/assets/home/style.css">
+  <script src="/assets/home/main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <nav class="top-nav top-nav--subpage" aria-label="Primary navigation">
+    <div class="top-nav__inner">
+      <a class="top-nav__brand" href="/">Kai Cheng</a>
+      <div class="top-nav__right">
+        <div class="top-nav__links">
+          <a href="/">Home</a>
+          <a href="/thoughts/">Thoughts</a>
+          <a href="/learning/" class="is-active">Learning</a>
+          <a href="/journal/">Journal</a>
+          <a href="/life/">Life</a>
+        </div>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme" title="Toggle light / dark theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.5"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main" class="page">
+    <header class="subpage-header">
+      <h1 class="subpage-title">Mathematical Foundations for Data Analysis</h1>
+      <div class="subpage-meta">Jeff M. Phillips &middot; Math</div>
+    </header>
+    <article class="prose">
+      <h2>📖 Overview</h2>
+<p>I read this book after learning the basics of machine learning. It really strengthened my understanding of the mathematical concepts that underpin data analysis techniques. The book covers a wide range of topics, including probability, linear algebra, distance metrics, regression, clustering, and classification. Each chapter builds on the previous ones, providing a comprehensive foundation for anyone interested in data science. And this book solves many questions that I haven't figure out before like the meaning of Support Vector Machine, Principal Component Analysis, and Singular Value Decomposition. I highly recommend this book to anyone looking to deepen their understanding of the mathematical principles behind data analysis or machine learning.</p>
+<h2>📅 Learning Journey</h2>
+<p><strong>Chapter 1 Probability Review</strong></p>
+<ul>
+<li>2025.10.22 1.1 Sample Space</li>
+<li>2025.10.22 1.2 Conditional Probability and Independence</li>
+<li>2025.10.25 1.3 Density Functions</li>
+<li>2025.10.25 1.4 Expected Value</li>
+<li>2025.10.25 1.5 Variance</li>
+<li>2025.10.25 1.6 Joint, Marginal, and Conditional Distributions</li>
+<li>2025.10.25 1.7 Bayes' Rule</li>
+<li>2025.10.25 1.8 Bayesian Inference</li>
+</ul>
+<p><strong>Chapter 2 Convergence and Sampling</strong></p>
+<ul>
+<li>2025.10.28 2.1 Sampling and Estimation</li>
+<li>2025.10.28 2.2 Probably Approximately Correct (PAC)</li>
+<li>2025.10.28 2.3 Concentration of Measure</li>
+<li>2025.10.28 2.4 Importance Sampling</li>
+</ul>
+<p><strong>Chapter 3 Linear Algebra Review</strong></p>
+<ul>
+<li>2025.10.31 3.1 Vectors and Matrices</li>
+<li>2025.10.31 3.2 Addition and Multiplication</li>
+<li>2025.10.31 3.3 Norms</li>
+<li>2025.10.31 3.4 Linear Independence</li>
+<li>2025.10.31 3.5 Rank</li>
+<li>2025.10.31 3.6 Square Matrices and Properties</li>
+<li>2025.10.31 3.7 Orthogonality</li>
+</ul>
+<p><strong>Chapter 4 Distance and Nearest Neighbors</strong></p>
+<ul>
+<li>2025.11.6 4.1 Metrics</li>
+<li>2025.11.6 4.2 Lp Distances and their Relatives</li>
+<li>2025.11.6 4.3 Distances for Sets and Strings</li>
+<li>2025.11.6 4.4 Modeling Text with Distances</li>
+<li>2025.11.7 4.5 Similarities</li>
+<li>2025.11.7 4.6 Locality Sensitive Hashing</li>
+</ul>
+<p><strong>Chapter 5 Linear Regression</strong></p>
+<ul>
+<li>2025.11.19 5.1 Simple Linear Regression</li>
+<li>2025.11.19 5.2 Linear Regression with Multiple Explanatory Variables</li>
+<li>2025.11.19 5.3 Polynomial Regression</li>
+<li>2025.11.19 5.4 Cross-Validation</li>
+<li>2025.11.20 5.5 Regularized Regression</li>
+</ul>
+<p><strong>Chapter 6 Gradient Descent</strong></p>
+<ul>
+<li>2025.11.24 6.1 Functions</li>
+<li>2025.11.24 6.2 Gradients</li>
+<li>2025.11.24 6.3 Gradient Descent</li>
+<li>2025.11.24 6.4 Fitting a Model to Data</li>
+</ul>
+<p><strong>Chapter 7 Dimensionality Reduction</strong></p>
+<ul>
+<li>2025.12.1 7.1 Data Matrices</li>
+<li>2025.12.1 7.2 Singular Value Decomposition</li>
+<li>2025.12.1 7.3 Eigenvalues and Eigenvectors</li>
+<li>2025.12.1 7.4 The Power Method</li>
+<li>2025.12.1 7.5 Principal Component Analysis</li>
+<li>2025.12.9 7.6 Multidimensional Scaling</li>
+<li>2025.12.9 7.7 Linear Discriminant Analysis</li>
+<li>2025.12.9 7.8 Distance Metric Learning</li>
+<li>2025.12.9 7.9 Matrix Completion</li>
+<li>2025.12.9 7.10 Random Projections</li>
+</ul>
+<p><strong>Chapter 8 Clustering</strong></p>
+<ul>
+<li>2025.12.23 8.1 Voronoi Diagrams</li>
+<li>2025.12.23 8.2 Gonzalez's Algorithm for k-Center Clustering</li>
+<li>2025.12.23 8.3 Lloyd's Algorithm for k-Means Clustering</li>
+<li>2025.12.23 8.4 Mixture of Gaussians</li>
+<li>2025.12.23 8.5 Hierarchical Clustering</li>
+<li>2025.12.23 8.6 Density-Based Clustering and Outliers</li>
+<li>2025.12.23 8.7 Mean Shift Clustering</li>
+</ul>
+<p><strong>Chapter 9 Classification</strong></p>
+<ul>
+<li>2026.1.17 9.1 Linear Classifiers</li>
+<li>2026.1.17 9.2 Perceptron Algorithm</li>
+<li>2026.1.17 9.3 Support Vector Machines and Kernels</li>
+<li>2026.1.17 9.4 Learnability and VC dimension</li>
+<li>2026.1.17 9.5 kNN Classifiers</li>
+<li>2026.1.17 9.6 Decision Trees</li>
+<li>2026.1.17 9.7 Neural Networks</li>
+</ul>
+<p><strong>Chapter 10 Graph Structured Data</strong></p>
+<ul>
+<li>2026.1.18 10.1 Markov Chains</li>
+<li>2026.1.18 10.2 PageRank</li>
+<li>2026.1.18 10.3 Spectral Clustering on Graphs</li>
+<li>2026.1.18 10.4 Communities in Graphs</li>
+</ul>
+<p><strong>Chapter 11 Big Data and Sketching</strong></p>
+<ul>
+<li>2026.1.19 11.1 The Streaming Model</li>
+<li>2026.1.19 11.2 Frequent Items</li>
+<li>2026.1.19 11.3 Matrix Sketching</li>
+</ul>
+
+    </article>
+  </main>
+</body>
+</html>

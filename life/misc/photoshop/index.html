@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Photoshop · Toolbox · Kai Cheng</title>
+  <meta name="description" content="A4 标准尺寸：210mm × 297mm">
+  <meta name="theme-color" content="#f9fbfb">
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/images/favicon-32x32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon-180x180.png">
+  <script>
+    (function () {
+      var pref = null;
+      try { pref = localStorage.getItem('cyanhaze-theme'); } catch (e) {}
+      document.documentElement.dataset.theme = pref || 'light';
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/assets/home/style.css">
+  <script src="/assets/home/main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <nav class="top-nav top-nav--subpage" aria-label="Primary navigation">
+    <div class="top-nav__inner">
+      <a class="top-nav__brand" href="/">Kai Cheng</a>
+      <div class="top-nav__right">
+        <div class="top-nav__links">
+          <a href="/">Home</a>
+          <a href="/thoughts/">Thoughts</a>
+          <a href="/learning/">Learning</a>
+          <a href="/journal/">Journal</a>
+          <a href="/life/" class="is-active">Life</a>
+        </div>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme" title="Toggle light / dark theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.5"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main" class="page">
+    <header class="subpage-header">
+      <h1 class="subpage-title">Photoshop</h1>
+      <p class="subpage-lead">Photoshop &amp; Print **Quick Reference**</p>
+    </header>
+    <article class="prose">
+      <h2>📏 尺寸与设计 (Size &amp; Design)</h2>
+<ul>
+<li>A4 标准尺寸：<code>210mm × 297mm</code></li>
+<li>封面总宽 (含12.5mm书脊)：<code>432.5mm</code> (210+210+12.5)</li>
+<li>书脊厚度公式 (按张数)：<code>张数 × 0.001346 × 纸张克数</code></li>
+<li>书脊厚度公式 (按面数)：<code>总面数 ÷ 2 × 单张纸厚度</code></li>
+<li>胶版纸书脊公式：<code>0.00067 × 纸张定量 × 总面数</code></li>
+</ul>
+<h2>🖨️ A4/B5 普通纸打印 (Standard Paper)</h2>
+<ul>
+<li>黑白 - 双面：<code>0.1元/张</code> (0.05/面)</li>
+<li>黑白 - 单面：<code>0.07元/张</code></li>
+<li>彩色 - 双面：<code>0.2元/张</code> (0.1/面)</li>
+<li>彩色 - 单面：<code>0.15元/张</code></li>
+</ul>
+<h2>📄 A5 打印 (A5 Printing)</h2>
+<ul>
+<li>黑白 - 双面：<code>0.07元/张</code></li>
+<li>黑白 - 单面：<code>0.05元/张</code></li>
+<li>70g喷墨 - 彩色双面：<code>0.08元/张</code></li>
+<li>70g喷墨 - 彩色单面：<code>0.1元/张</code></li>
+</ul>
+<h2>📑 A3 打印 (A3 Printing)</h2>
+<ul>
+<li>黑白 - 双面：<code>0.2元/张</code> (0.1/面)</li>
+<li>黑白 - 单面：<code>0.14元/张</code></li>
+<li>彩色 - 双面：<code>0.4元/张</code> (0.2/面)</li>
+<li>彩色 - 单面：<code>0.3元/张</code></li>
+</ul>
+<h2>📜 道林纸打印 (Dowling Paper)</h2>
+<ul>
+<li>A4 - 彩色双面：<code>0.15元/面</code> (0.2/张)</li>
+<li>A4 - 彩色单面：<code>0.2元/张</code></li>
+<li>A4 - 黑白双面：<code>0.08元/面</code> (0.1/张)</li>
+<li>A4 - 黑白单面：<code>0.1元/张</code></li>
+</ul>
+
+    </article>
+  </main>
+</body>
+</html>

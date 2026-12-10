@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Powershell · Toolbox · Kai Cheng</title>
+  <meta name="description" content="列出当前目录文件: ls (或者 dir, gci)">
+  <meta name="theme-color" content="#f9fbfb">
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/images/favicon-32x32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon-180x180.png">
+  <script>
+    (function () {
+      var pref = null;
+      try { pref = localStorage.getItem('cyanhaze-theme'); } catch (e) {}
+      document.documentElement.dataset.theme = pref || 'light';
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/assets/home/style.css">
+  <script src="/assets/home/main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <nav class="top-nav top-nav--subpage" aria-label="Primary navigation">
+    <div class="top-nav__inner">
+      <a class="top-nav__brand" href="/">Kai Cheng</a>
+      <div class="top-nav__right">
+        <div class="top-nav__links">
+          <a href="/">Home</a>
+          <a href="/thoughts/">Thoughts</a>
+          <a href="/learning/">Learning</a>
+          <a href="/journal/">Journal</a>
+          <a href="/life/" class="is-active">Life</a>
+        </div>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme" title="Toggle light / dark theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.5"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main" class="page">
+    <header class="subpage-header">
+      <h1 class="subpage-title">Powershell</h1>
+      <p class="subpage-lead">PowerShell Command</p>
+    </header>
+    <article class="prose">
+      <h3>📂 File System</h3>
+<ul>
+<li><strong>列出当前目录文件</strong>: <code>ls</code> (或者 <code>dir</code>, <code>gci</code>)
+<ul>
+<li><em>PowerShell 原名: <code>Get-ChildItem</code></em></li>
+</ul>
+</li>
+<li><strong>进入目录</strong>: <code>cd &lt;path&gt;</code>
+<ul>
+<li><em>PowerShell 原名: <code>Set-Location</code></em></li>
+</ul>
+</li>
+<li><strong>返回上一级</strong>: <code>cd ..</code></li>
+<li><strong>新建文件夹</strong>: <code>mkdir &lt;folder_name&gt;</code>
+<ul>
+<li><em>PowerShell 原名: <code>New-Item -ItemType Directory</code></em></li>
+</ul>
+</li>
+<li><strong>新建空文件</strong>: <code>ni &lt;filename.txt&gt;</code> (或者 <code>echo $null &gt; file.txt</code>)
+<ul>
+<li><em>PowerShell 原名: <code>New-Item</code></em></li>
+</ul>
+</li>
+<li><strong>删除文件/文件夹</strong>: <code>rm &lt;path&gt;</code> (递归删除加 <code>-r</code>)
+<ul>
+<li><em>PowerShell 原名: <code>Remove-Item</code></em></li>
+</ul>
+</li>
+<li><strong>复制文件</strong>: <code>cp &lt;source&gt; &lt;dest&gt;</code>
+<ul>
+<li><em>PowerShell 原名: <code>Copy-Item</code></em></li>
+</ul>
+</li>
+<li><strong>移动/重命名文件</strong>: <code>mv &lt;source&gt; &lt;dest&gt;</code>
+<ul>
+<li><em>PowerShell 原名: <code>Move-Item</code></em></li>
+</ul>
+</li>
+<li><strong>查看文件内容</strong>: <code>cat &lt;filename&gt;</code>
+<ul>
+<li><em>PowerShell 原名: <code>Get-Content</code></em></li>
+<li><em>场景: 查看 log 文件或者读取 key。</em></li>
+</ul>
+</li>
+<li><strong>用资源管理器打开当前文件夹 (神器)</strong>: <code>ii .</code>
+<ul>
+<li><em>PowerShell 原名: <code>Invoke-Item</code>。场景: 终端敲累了，想弹窗出来看文件。</em></li>
+</ul>
+</li>
+</ul>
+<h3>🔍 Search &amp; Filtering</h3>
+<ul>
+<li><strong>在文件中查找字符串</strong>: <code>sls &quot;pattern&quot; &lt;filename&gt;</code>
+<ul>
+<li><em>PowerShell 原名: <code>Select-String</code>。这是 PS 版的 <code>grep</code>。</em></li>
+<li><em>例: <code>sls &quot;error&quot; log.txt</code></em></li>
+</ul>
+</li>
+<li><strong>查找命令的位置</strong>: <code>gcm &lt;command_name&gt;</code>
+<ul>
+<li><em>PowerShell 原名: <code>Get-Command</code>。这是 PS 版的 <code>which</code> 或 <code>where</code>。</em></li>
+<li><em>场景: 查看到底调用的是哪个 python.exe。</em></li>
+</ul>
+</li>
+</ul>
+<h3>⚙️ System &amp; Environment (系统与环境)</h3>
+<ul>
+<li><strong>查看环境变量</strong>: <code>$env:Path</code>
+<ul>
+<li><em>场景: 报错 &quot;command not found&quot; 时，检查你的程序路径有没有在里面。</em></li>
+</ul>
+</li>
+<li><strong>临时设置环境变量</strong>: <code>$env:HTTP_PROXY=&quot;http://127.0.0.1:7890&quot;</code>
+<ul>
+<li><em>场景: 临时给终端挂梯子下载东西。</em></li>
+</ul>
+</li>
+<li><strong>查看历史命令</strong>: <code>history</code> (或者 <code>h</code>)</li>
+<li><strong>清屏</strong>: <code>clear</code> (或者 <code>cls</code>)</li>
+<li><strong>修改执行策略 (必会)</strong>: <code>Set-ExecutionPolicy RemoteSigned -Scope CurrentUser</code>
+<ul>
+<li>第一次运行 Python 虚拟环境激活脚本 (<code>activate.ps1</code>) 报错时，必须执行这个，否则 Windows 默认禁止运行脚本。</li>
+</ul>
+</li>
+</ul>
+<h3>🌐 Network &amp; Download</h3>
+<ul>
+<li><strong>下载文件</strong>: <code>iwr &lt;url&gt; -OutFile &lt;filename&gt;</code>
+<ul>
+<li><em>PowerShell 原名: <code>Invoke-WebRequest</code>。这是 PS 版的 <code>wget</code> 或 <code>curl</code>。</em></li>
+</ul>
+</li>
+<li><strong>测试端口连通</strong>: <code>tnc &lt;ip&gt; -port &lt;port&gt;</code>
+<ul>
+<li><em>PowerShell 原名: <code>Test-NetConnection</code>。</em></li>
+<li><em>场景: 比如 <code>tnc 192.168.1.5 -port 22</code>，测试能不能 SSH 连上机器人。</em></li>
+</ul>
+</li>
+</ul>
+<h3>💡 Piping</h3>
+<ul>
+<li><strong>查看进程并按内存排序</strong>: <code>ps | sort PM -Descending</code></li>
+<li><strong>查找占用端口的进程 ID</strong>: <code>Get-NetTCPConnection -LocalPort 4000 | Select-Object OwningProcess</code></li>
+</ul>
+
+    </article>
+  </main>
+</body>
+</html>

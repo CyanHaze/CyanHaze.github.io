@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ZJU Living Guide · Toolbox · Kai Cheng</title>
+  <meta name="description" content="pnpm install">
+  <meta name="theme-color" content="#f9fbfb">
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/images/favicon-32x32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon-180x180.png">
+  <script>
+    (function () {
+      var pref = null;
+      try { pref = localStorage.getItem('cyanhaze-theme'); } catch (e) {}
+      document.documentElement.dataset.theme = pref || 'light';
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/assets/home/style.css">
+  <script src="/assets/home/main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <nav class="top-nav top-nav--subpage" aria-label="Primary navigation">
+    <div class="top-nav__inner">
+      <a class="top-nav__brand" href="/">Kai Cheng</a>
+      <div class="top-nav__right">
+        <div class="top-nav__links">
+          <a href="/">Home</a>
+          <a href="/thoughts/">Thoughts</a>
+          <a href="/learning/">Learning</a>
+          <a href="/journal/">Journal</a>
+          <a href="/life/" class="is-active">Life</a>
+        </div>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme" title="Toggle light / dark theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.5"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main" class="page">
+    <header class="subpage-header">
+      <h1 class="subpage-title">ZJU Living Guide</h1>
+      <p class="subpage-lead">ZJU-Living-Guide</p>
+    </header>
+    <article class="prose">
+      <h2>ZJU-Living-Better</h2>
+<pre><code class="language-javascript"># Setup (one-time)
+
+pnpm install
+cp .env.example .env
+
+# Edit .env with credentials
+
+# Test setup
+
+node courses.zju/todolist.js
+
+# Start attendance automation
+
+node courses.zju/autosign.js
+
+# Download materials
+
+node courses.zju/materialDown.js
+
+# View quiz answers
+
+node courses.zju/quizanswer.js
+
+# Extract video URLs
+
+node classroom.zju/getVideoURL.js
+
+# Incremental material sync
+
+node courses.zju/materialMaintainer.js
+
+# Archive Webplus document
+
+node webplus.zju/saveDoc.js
+</code></pre>
+<h2>Learning at ZJU</h2>
+<ul>
+<li>引导手动登录并自动更新登录凭据和本地会话:<code>login</code></li>
+<li>管理学在浙大课程信息与章节:<code>course</code></li>
+<li>管理学在浙大云盘资源:<code>resource</code></li>
+<li>管理学在浙大活动任务:<code>assignment</code></li>
+<li>处理学在浙大签到任务:<code>rollcall</code></li>
+</ul>
+
+    </article>
+  </main>
+</body>
+</html>
