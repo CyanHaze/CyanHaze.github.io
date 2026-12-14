@@ -9,37 +9,6 @@
     };
     window.addEventListener('scroll', syncNav, { passive: true });
     syncNav();
-
-    // Keep the links visible and wrapping until the menu button is ready.
-    var links = topNav.querySelector('.top-nav__links');
-    var menu = document.createElement('button');
-    menu.type = 'button';
-    menu.className = 'top-nav__menu';
-    menu.textContent = 'Menu';
-    links.id = 'primary-links';
-    menu.setAttribute('aria-controls', links.id);
-    menu.setAttribute('aria-expanded', 'false');
-    links.before(menu);
-
-    var closeMenu = function () {
-      menu.setAttribute('aria-expanded', 'false');
-    };
-    menu.addEventListener('click', function () {
-      menu.setAttribute('aria-expanded', menu.getAttribute('aria-expanded') !== 'true');
-    });
-    document.addEventListener('click', function (e) {
-      if (!menu.contains(e.target)) closeMenu();
-    });
-    document.addEventListener('focusin', function (e) {
-      if (e.target !== menu && !links.contains(e.target)) closeMenu();
-    });
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
-        closeMenu();
-        menu.focus();
-      }
-    });
-    window.matchMedia('(max-width: 40rem)').addEventListener('change', closeMenu);
   }
 
   var navLinks = Array.prototype.slice.call(document.querySelectorAll('.top-nav__links a[href^="#"]'));
