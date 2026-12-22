@@ -751,38 +751,48 @@ img {
 
 .publication .project-title {
   font-size: 1.1rem;
+  letter-spacing: -0.015em;
   text-wrap: balance;
   hyphens: none;
 }
 
+.publication .project-title span {
+  display: inline-block;
+  max-width: 100%;
+}
+
 .publication__meta {
   display: grid;
-  gap: 0.2rem;
+  gap: 0.45rem;
   margin: 0.45rem 0 0;
   line-height: 1.45;
 }
 
-.publication__meta svg {
-  margin-left: 0.25rem;
-  vertical-align: 0.17em;
+.publication__meta sup {
+  margin-inline-start: 0.12em;
+  font-size: 0.8em;
+  line-height: 0;
+  vertical-align: 0.42em;
 }
 
 .publication__venue {
-  font-size: 0.92rem;
+  border-inline-start: 3px solid var(--amber);
+  padding-inline-start: 0.55rem;
+  margin-block: 0.12rem;
+  color: var(--ink);
+  font-size: 0.94rem;
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: 0.03em;
+}
+
+.publication__venue strong {
   font-weight: 650;
-  color: var(--accent);
-  letter-spacing: 0.035em;
+  letter-spacing: 0.055em;
 }
 
 .publication .tag-btn {
   font-size: 0.9rem;
-}
-
-.publication .tag-btn[aria-disabled="true"] {
-  border-style: dashed;
-  background: transparent;
-  color: var(--muted);
-  cursor: default;
 }
 
 .project-desc {

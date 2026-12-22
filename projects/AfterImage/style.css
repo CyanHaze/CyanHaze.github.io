@@ -11,7 +11,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 var(--sans
 h1,h2,h3,p,figure{margin:0}
 h2,h3,#category{text-wrap:balance}
 #rope h2 span{white-space:nowrap}
-html{scroll-padding-top:72px;scroll-behavior:smooth}
+html{scroll-behavior:smooth}
 a{color:inherit;text-decoration:none}
 button,input,select{color:inherit;font:inherit;margin:0;cursor:pointer}
 button{background:none;border:none;padding:0}
@@ -21,17 +21,9 @@ a:hover,.pager button:hover,#reset:hover{color:var(--ochre)}
 :focus-visible{outline:2px solid var(--gold);outline-offset:4px}
 ::selection{background:#f3da97;color:var(--ink)}
 .wrap{width:min(1180px,89%);margin-inline:auto}
-header{position:sticky;z-index:9;top:0;border-bottom:1px solid #f4d89840;background:var(--midnight);color:var(--ivory)}
-header a:hover,.masthead a:hover,nav a.active{color:var(--brass)}
-header :focus-visible,.masthead :focus-visible,.explorer :focus-visible{outline-color:var(--brass)}
-.bar,.identity,nav,.resources,.resource,.heading,.kicker,.authors,.chart-head,.seg,.pager,.controls,.step,.check,.mass-key,.budget-label,footer{display:flex;align-items:center}
-.bar{height:68px;gap:36px}
-.identity{font-size:20px;letter-spacing:-.65px;font-weight:680;gap:9px;margin-right:auto}
-header .identity img{color-scheme:dark}
-nav{gap:32px;font-size:16px;letter-spacing:-.025em;font-weight:500}
-.resources{gap:23px;padding-left:28px;border-left:1px solid #f4d89865}
-.resource{gap:6px;font-size:16px;letter-spacing:-.02em;font-weight:550}
-.resource.pending{color:var(--brass);cursor:default}
+.masthead a:hover,.masthead a:focus-visible{color:var(--brass)}
+.masthead :focus-visible,.explorer :focus-visible{outline-color:var(--brass)}
+.identity,.resources,.resource,.heading,.kicker,.authors,.chart-head,.seg,.pager,.controls,.step,.check,.mass-key,.budget-label,footer{display:flex;align-items:center}
 /* Warm light and fine vertical threads behind the point cloud. */
 .masthead{
   position:relative;isolation:isolate;overflow:hidden;color:var(--ivory);
@@ -51,8 +43,8 @@ nav{gap:32px;font-size:16px;letter-spacing:-.025em;font-weight:500}
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='170'%3E%3Cfilter id='grain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.83' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23grain)' opacity='.12'/%3E%3C/svg%3E");
   mix-blend-mode:soft-light;
 }
-.hero{position:relative;display:flex;align-items:center;min-height:clamp(358px,min(34vw,44vh),462px)}
-.opening{padding-block:24px;position:relative;z-index:1}
+.hero{position:relative;display:flex;align-items:center}
+.opening{padding-block:clamp(30px,3vw,48px);position:relative;z-index:1}
 .venue{color:var(--brass);font-size:17px;font-weight:650;letter-spacing:.12em;line-height:1.4;margin-bottom:10px}
 h1{font-size:clamp(68px,7.85vw,108px);letter-spacing:-.043em;line-height:1.05;font-weight:610;margin-left:-.046em}
 .song{display:inline-flex;align-items:flex-start;gap:.105em}
@@ -62,8 +54,12 @@ h1{font-size:clamp(68px,7.85vw,108px);letter-spacing:-.043em;line-height:1.05;fo
 .authors{gap:22px;margin-top:22px;font-size:clamp(17px,1.48vw,20px);font-weight:520;letter-spacing:-.025em}
 .authors a{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;text-decoration-color:#d5b779}
 .authors a:hover{text-decoration-color:currentColor}
-.authors svg{display:inline-block;width:.75em;margin-left:5px;vertical-align:super;color:var(--brass)}
+.authors sup{display:inline-block;margin-inline-start:.12em;font-size:.8em;line-height:0;vertical-align:.42em;color:var(--brass)}
 .affiliation{margin-top:6px;font-size:18px;color:var(--brass);letter-spacing:-.01em}
+.resources{gap:26px;margin-top:24px}
+.resource{flex-direction:column;gap:7px;min-width:56px;padding-block:3px;font-size:16px;font-weight:550;letter-spacing:-.02em;line-height:1.25;border-radius:6px}
+.resource svg{transition:transform .18s ease}
+.resource:is(:hover,:focus-visible) svg{transform:translateY(-3px)}
 #arm{position:absolute;right:-.25%;width:51.5%;height:auto;max-height:94%;object-fit:contain;display:block;top:50%;transform:translateY(-50%)}
 section{border-top:1px solid var(--rule);padding:48px 0 62px}
 #rope{border-top:0;padding-top:34px}
@@ -195,8 +191,8 @@ tbody tr:nth-child(even){color:var(--ochre)}
 .paired{border-top:1px solid var(--rule);margin-top:18px;padding-top:16px;color:var(--ink);font-size:16px}
 .paired strong{color:var(--ink)}
 footer{border-top:1px solid var(--rule);padding:30px 0 42px;font-size:16px}
-footer .identity{font-size:18px}
-footer .identity img{color-scheme:light}
+.identity{font-size:18px;letter-spacing:-.65px;font-weight:680;gap:9px}
+.identity img{color-scheme:light}
 /* Citation */
 #bibtex pre{white-space:pre-wrap;overflow-wrap:anywhere;border-left:4px solid var(--gold);border-radius:0 12px 12px 0;background:var(--light);margin:22px 0 0;padding:24px 28px}
 #bib-entry{font:500 16px/1.75 var(--mono);color:var(--ink)}
@@ -210,9 +206,9 @@ footer .identity img{color-scheme:light}
 #copy-bib:hover{background:var(--midnight)}
 
 @media(min-width:971px) and (max-height:810px){
-  .hero{min-height:clamp(315px,41vh,344px)}
+  .opening{padding-block:26px}
   .venue{font-size:16px;margin-bottom:6px}
-  .bar{height:58px}
+  .resources{margin-top:18px}
   h1{font-size:min(7.4vw,91px)}
   .subtitle{font-size:23px;margin-top:13px}
   .authors{margin-top:16px;font-size:18px}
@@ -240,24 +236,14 @@ footer .identity img{color-scheme:light}
   .explorer{padding:20px}
   .views figcaption{font-size:14px}
   .views b{font-size:14px}
-  .bar,nav{gap:18px}
-  .resource,nav{font-size:15px}
-  .resources{gap:15px;padding-left:19px}
-  .hero{min-height:325px}
   #filters{gap:4px}
   select{max-width:135px}
 }
-@media(max-width:830px){
-  nav{display:none}
-}
 @media(max-width:760px){
   .wrap{width:90%}
-  .bar{height:56px;gap:14px}
-  .resources{gap:10px;padding-left:13px}
-  .resource{font-size:15px;gap:4px}
-  .identity{font-size:17px;gap:6px}
-  .identity img{width:32px}
-  .hero{min-height:315px}
+  .resources{margin-top:18px;gap:22px}
+  .resource{font-size:15px;gap:6px}
+  .resource svg{width:29px;height:29px}
   h1{font-size:8.5vw}
   .subtitle{font-size:2.76vw;margin-top:13px}
   .heading{align-items:flex-start;flex-direction:column;gap:12px}
@@ -293,16 +279,15 @@ footer .identity img{color-scheme:light}
   #bib-entry{font-size:15px}
 }
 @media(max-width:600px){
-  .resources{gap:18px;border:0;padding:0}
+  .resources{justify-content:center;gap:clamp(22px,7vw,32px)}
   .hero{display:block}
   .opening{text-align:center;padding:26px 0 0}
   .venue{font-size:16px;margin-bottom:8px}
-  .identity{font-size:18px}
   h1{font-size:15.4vw}
   .subtitle{font-size:clamp(18px,4.85vw,23px);margin:12px auto 0}
   .authors{justify-content:center;margin-top:16px;gap:18px}
-  .affiliation{font-size:16px;margin:4px 0 9px}
-  #arm{position:static;width:100%;transform:none;margin:1px auto 6px;max-height:275px}
+  .affiliation{font-size:16px;margin-top:4px}
+  #arm{position:static;width:100%;transform:none;margin:12px auto 6px;max-height:275px}
   #rope{padding-top:24px}
   h2{font-size:clamp(23px,6.5vw,32px)}
   .kicker{font-size:14px;margin-bottom:8px}
@@ -326,13 +311,10 @@ footer .identity img{color-scheme:light}
 @media(max-width:370px){
   .pager{gap:6px;font-size:14px}
   .views figure:nth-child(n+3) b{width:100%}
-  .resources{gap:11px}
-  .resource{font-size:14px}
   .controls .seg button,.check{font-size:14px}
   .group{grid-template-columns:88px 1fr 52px 52px;font-size:14px;gap:4px}
   .citation-actions{gap:13px;font-size:15px}
   #copy-bib{min-width:90px;padding:9px 12px}
-  .bar{gap:6px}
   .identity{font-size:16px}
   .controls{gap:12px}
   .controls .seg button{padding:7px 9px;min-width:44px}
@@ -343,5 +325,5 @@ footer .identity img{color-scheme:light}
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *{transition:none!important}
-  .song:is(:hover,:focus-visible) svg{transform:none}
+  .song:is(:hover,:focus-visible) svg,.resource:is(:hover,:focus-visible) svg{transform:none}
 }

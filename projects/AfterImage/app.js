@@ -1,14 +1,7 @@
 import { explorer } from './attention.js'
 
 const $ = id => document.getElementById(id)
-const nav = [...document.querySelectorAll('nav a')]
-function trackSection() {
-  const atBottom = scrollY + innerHeight >= document.documentElement.scrollHeight - 2
-  const active = atBottom ? nav.at(-1) : nav.filter(a=>document.querySelector(a.hash).getBoundingClientRect().top<innerHeight*.38).pop()
-  nav.forEach(link=>link.classList.toggle('active',link===active))
-}
-window.addEventListener('scroll',trackSection,{passive:true})
-trackSection()
+
 function segment(id, callback) {
   const list = [...$(id).children]
   list.forEach(btn => btn.onclick = () => {
@@ -218,4 +211,4 @@ function citation() {
 citation()
 budget()
 explorer({$,segment,error})
-fetch('assets/results.json').then(r=>r.json()).then(data=>{diagnostics(data);results(data);trackSection()}).catch(error)
+fetch('assets/results.json').then(r=>r.json()).then(data=>{diagnostics(data);results(data)}).catch(error)
