@@ -152,7 +152,7 @@ def write_page(rel_path: str, content: str) -> None:
 def rewrite_journal_images(md_text: str) -> str:
     """Convert relative ./Figures25/... image syntax (even with spaces/parens) to clean figures."""
     pattern = re.compile(
-        r'!\[([^\]]*)\]\(\s*(\./(?:Figures25|Figures26|Lecture25|Live25)/[^\n]+?\.(?:jpg|jpeg|png|webp|gif))\s*(?:"([^"]*)")?\s*\)',
+        r'!\[([^\]]*)\]\(\s*(\./(?:Figures|Lecture|Live)\d{2}/[^\n]+?\.(?:jpg|jpeg|png|webp|gif))\s*(?:"([^"]*)")?\s*\)',
         re.I,
     )
 
@@ -364,12 +364,14 @@ def build_thoughts() -> int:
 # 2. Journal
 # ============================================================================
 
+# Annual specials use the same suffix and display order each year (e.g. 26Research.md).
 SPECIAL_ORDER = {
-    "25Review": (0, "年终", "2025年终总结"),
-    "25Live": (1, "现场", "2025现场"),
-    "25Reading": (2, "书影", "2025书影"),
-    "25Lecture": (3, "报告", "2025报告"),
-    "25Course": (4, "学习", "2025学习"),
+    "Review": (0, "年终"),
+    "Research": (1, "科研"),
+    "Live": (2, "现场"),
+    "Reading": (3, "书影"),
+    "Lecture": (4, "报告"),
+    "Course": (5, "学习"),
 }
 
 
@@ -384,25 +386,25 @@ def build_journal() -> int:
         slug = permalink.rstrip("/").split("/")[-1] if permalink else f.stem
 
         stem = f.stem
-        if stem in SPECIAL_ORDER:
-            order_idx, list_tag, meta_label = SPECIAL_ORDER[stem]
-            group = "specials"
-            sort_key = (2025, 13, -order_idx)
-        elif stem.startswith("26."):
-            group = "2026"
-            month = int(stem.split(".")[1])
-            sort_key = (2026, month, 0)
+        # Keep the archive usable for drafts without front matter.
+        monthly = re.fullmatch(r"(\d{2})\.(\d{1,2})", stem)
+        special = SPECIAL_ORDER.get(stem[2:]) if stem[:2].isdigit() else None
+        if special:
+            year = 2000 + int(stem[:2])
+            order_idx, list_tag = special
+            group = f"{year} Specials"
+            sort_key = (year, 13, -order_idx)
+            meta_label = fm_title
+        elif monthly:
+            year = 2000 + int(monthly[1])
+            month = int(monthly[2])
+            group = str(year)
+            sort_key = (year, month, 0)
             list_tag = f"{month}月"
-            meta_label = f"2026年{month}月"
-        elif stem.startswith("25."):
-            group = "2025"
-            month = int(stem.split(".")[1])
-            sort_key = (2025, month, 0)
-            list_tag = f"{month}月"
-            meta_label = f"2025年{month}月"
+            meta_label = f"{year}年{month}月"
         else:
-            group = "2025"
-            sort_key = (2025, 0, 0)
+            group = "Other"
+            sort_key = (0, 0, 0)
             list_tag = ""
             meta_label = fm_title
 
@@ -460,16 +462,17 @@ def build_journal() -> int:
         )
 
     # Journal archive index
-    groups_meta = [
-        ("2026", "2026"),
-        ("specials", "2025 Specials"),
-        ("2025", "2025"),
-    ]
+    groups: dict[str, list[dict[str, Any]]] = {}
+    for post in posts:
+        groups.setdefault(post["group"], []).append(post)
+
+    tabs_html = []
     sections_html = []
-    for gkey, glabel in groups_meta:
-        gposts = [p for p in posts if p["group"] == gkey]
-        if not gposts:
-            continue
+    for glabel, gposts in groups.items():
+        gkey = glabel.lower().replace(" ", "-")
+        tabs_html.append(
+            f'        <button type="button" class="tab-pill" data-filter-group="{gkey}" aria-pressed="false">{glabel}</button>'
+        )
         rows = []
         for p in gposts:
             rows.append(
@@ -495,9 +498,7 @@ def build_journal() -> int:
       <h1 class="subpage-title">Journal</h1>
       <div class="subpage-tabs" role="group" aria-label="Filter journal entries">
         <button type="button" class="tab-pill" data-filter-group="all" aria-pressed="true">All ({len(posts)})</button>
-        <button type="button" class="tab-pill" data-filter-group="2026" aria-pressed="false">2026</button>
-        <button type="button" class="tab-pill" data-filter-group="specials" aria-pressed="false">2025 Specials</button>
-        <button type="button" class="tab-pill" data-filter-group="2025" aria-pressed="false">2025</button>
+{chr(10).join(tabs_html)}
       </div>
     </header>
 

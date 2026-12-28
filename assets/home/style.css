@@ -2073,6 +2073,23 @@ body.modal-open {
 }
 
 @media (max-width: 520px) {
+  .top-nav--subpage .top-nav__brand {
+    display: none;
+  }
+
+  .top-nav--subpage .top-nav__right {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .top-nav--subpage .top-nav__links {
+    flex-wrap: wrap;
+  }
+
+  .top-nav--subpage .top-nav__links a {
+    padding-inline: clamp(0.15rem, 3vw - 0.5rem, 0.36rem);
+  }
+
   .publication .tag-btn {
     padding-inline: 0.48rem;
   }
@@ -2097,12 +2114,12 @@ body.modal-open {
 }
 
 @media (max-width: 370px) {
-  .top-nav--home .top-nav__inner,
+  .top-nav .top-nav__inner,
   .top-nav--home + .page {
     padding-inline: 0.8rem;
   }
 
-  .top-nav--home .top-nav__links {
+  .top-nav__links {
     font-size: 0.875rem;
   }
 
