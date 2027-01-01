@@ -369,9 +369,10 @@ SPECIAL_ORDER = {
     "Review": (0, "年终"),
     "Research": (1, "科研"),
     "Live": (2, "现场"),
-    "Reading": (3, "书影"),
-    "Lecture": (4, "报告"),
-    "Course": (5, "学习"),
+    "Reading": (3, "阅读"),
+    "Movie": (4, "观影"),
+    "Lecture": (5, "报告"),
+    "Course": (6, "学习"),
 }
 
 
@@ -391,7 +392,8 @@ def build_journal() -> int:
         special = SPECIAL_ORDER.get(stem[2:]) if stem[:2].isdigit() else None
         if special:
             year = 2000 + int(stem[:2])
-            order_idx, list_tag = special
+            order_idx, default_tag = special
+            list_tag = fm.get("archive_label") or default_tag
             group = f"{year} Specials"
             sort_key = (year, 13, -order_idx)
             meta_label = fm_title

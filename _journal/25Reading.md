@@ -1,5 +1,6 @@
 ---
 title: "2025书影"
+archive_label: "书影"
 layout: single       
 author_profile: true 
 collection: journal   
